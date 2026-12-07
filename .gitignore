@@ -1,0 +1,16 @@
+# Environments and local tooling
+.venv/
+.python-version
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Data: the source archive permits reproduction only unaltered and with a link,
+# so neither the scraped editorials nor anything derived from them is published.
+# The folders are recreated by paths.ensure_dirs().
+data/
+
+# Written report and bibliography (coursework submission, not code)
+*.docx
+~$*.docx
